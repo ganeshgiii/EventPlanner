@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment</title>
+</head>
+<style>body{
+
+    margin:0;
+
+    font-family:Arial,sans-serif;
+
+    background:linear-gradient(135deg,#f5efff,#eef4ff);
+
+}
+    .payment-container{
+
+    width:500px;
+
+    margin:60px auto;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(123,44,191,.15);
+
+}.payment-container h1{
+
+    text-align:center;
+
+    color:#6a1fcf;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}.subtitle{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:35px;
+
+    font-size:18px;
+
+}.bill-card{
+
+    background:#faf8ff;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    margin-bottom:35px;
+
+}
+    .bill-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #e8ddff;
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+.bill-row:last-child{
+
+    border-bottom:none;
+
+}
+    .pay-btn{
+
+    display:block;
+
+    text-align:center;
+
+    padding:18px;
+
+    background:linear-gradient(90deg,#7b2cbf,#b84dff);
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    border-radius:18px;
+
+    transition:.3s;
+
+    box-shadow:0 8px 20px rgba(123,44,191,.3);
+
+}
+    .pay-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 30px rgba(123,44,191,.45);
+
+}
+    .secure{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#666;
+
+    font-size:16px;
+
+}
+</style>
+<!DOCTYPE html>
+
+<body>
+
+<a href="/cart">
+    <button class="back-btn">⬅</button>
+</a>
+
+<div class="payment-container">
+
+    <h1>💳 Payment Summary</h1>
+
+    <p class="subtitle">
+        Secure Payment • Fast Checkout
+    </p>
+
+    <div class="bill-card">
+
+        <div class="bill-row">
+            <span>Total Bill</span>
+            <span>₹<span th:text="${total}"></span></span>
+        </div>
+
+        <div class="bill-row">
+            <span>Advance Payment (40%)</span>
+            <span>₹<span th:text="${advanceAmount}"></span></span>
+        </div>
+
+        <div class="bill-row">
+            <span>Remaining Amount</span>
+            <span>₹<span th:text="${remainingAmount}"></span></span>
+        </div>
+
+    </div>
+
+    <a href="/confirmOrder" class="pay-btn">
+        💳 Pay Advance
+    </a>
+
+    <p class="secure">
+        🔒 Your payment is protected and secure.
+    </p>
+
+</div>
+
+
+</body>
+
+</html>

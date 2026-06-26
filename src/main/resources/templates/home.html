@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <img th:src="@{/images/wallpaper.png}" alt="Wallpaper" class="wallpaper">
+    <meta charset="UTF-8">
+    <title>Event Planner</title>
+
+</head>
+<style>
+    .wallpaper{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:15px;
+}
+    body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#f8e8ff,#e3f2fd);
+}
+
+
+.header{
+    text-align:center;
+    padding:40px;
+    background:white;
+}
+
+.header-image{
+    width:250px;
+    height:auto;
+    margin-bottom:20px;
+}
+.navbar{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin:20px 0;
+}
+.navbar button{
+    background: #7b2cbf;
+    color: white;
+
+    border: none;
+    border-radius: 15px;
+
+    padding: 14px 28px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+
+    box-shadow:
+        -6px -6px 15px rgba(255,255,255,0.7),
+         8px 8px 18px rgba(123,44,191,0.25);
+}
+.navbar button:hover{
+    transform: translateY(-5px);
+
+    box-shadow:
+        -8px -8px 20px rgba(255,255,255,0.8),
+        12px 12px 25px rgba(123,44,191,0.35);
+}
+.services{
+    width:60%;
+    margin:auto;
+    margin-top:40px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:10px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    min-height:120px;
+}
+
+.card h3{
+    color:#7b2cbf;
+}
+
+.why{
+    width:80%;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+}
+    .hero{
+    text-align:center;
+    padding:30px;
+}
+.hero h2{
+    color:#444;
+}
+.hero p{
+    color:#666;
+    font-size:18px;
+}
+    .vibe{
+    width: 60%;
+    margin: 50px auto;
+
+    text-align: center;
+
+    background: white;
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.why-us{
+    margin-top:40px;
+}
+
+.why-us h2{
+    text-align:center;
+    font-size:38px;
+    color:#6a1fcf;
+    margin-bottom:25px;
+}
+
+.why-list{
+    width:320px;
+    margin:0 auto;
+}
+
+.why-list p{
+    text-align:left;
+    font-size:18px;
+    margin:18px 0;
+    color:#333;
+    font-weight:300;
+}
+.contact h2{
+    color:#333;
+    }
+</style>
+<body>
+
+<div class="header">
+
+    <h1>🎉 EVENT PLANNER 🎉</h1>
+
+    <h3>Plan Your Perfect Celebration</h3>
+    </div>
+<div class="hero" >
+    <h2>Plan Your Dream Event With Us</h2>
+    <p>Food • Decorations • Games • Cakes</p>
+</div>
+<div class="navbar">
+    <a href="/menu">
+        <button style="margin-right: 20px;" > Menu </button>
+    </a>
+
+
+    <a href="/login">
+        <button style="margin-right: 20px;"> Login</button>
+    </a>
+
+       <a href="/register">
+        <button style="margin-right: 20px;"> Register</button>
+    </a>
+
+    <a href="/about">
+        <button style="margin-right: 20px;" >About</button>
+    </a>
+
+    <a href="/contact">
+        <button style="margin-right: 20px; ">Contact</button>
+    </a>
+    <a href="/cart">
+        <button style="margin-right: 20px; ">View Cart</button>
+    </a>
+</div>
+
+<div class="services">
+
+
+    <div class="card">
+        <h3>🎂 Birthday Parties</h3>
+        <p>Make your birthday memorable with decorations and activities.</p>
+    </div>
+
+    <div class="card">
+        <h3>💍 Wedding Planning</h3>
+        <p>Complete wedding arrangements with professional organizers.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎉 Anniversary Celebrations</h3>
+        <p>Celebrate special moments with customized packages.</p>
+    </div>
+    <div class="card">
+        <h3>🏢 Corporate Events</h3>
+        <p>Professional planning for meetings and office parties.</p>
+    </div>
+</div>
+<div class="vibe">
+    <div class="why-us">
+    <h2>Why Choose Us?</h2>
+        <div class="why-list">
+
+    <p>✔ Easy Online Booking</p>
+    <p>✔ Affordable Packages</p>
+    <p>✔ Experienced Event Managers</p>
+    <p>✔ 24 × 7 Customer Support</p>
+        </div>
+</div>
+    <div class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 +91 9032922508</p>
+    <p>📧 paisaganesh999@gmail.com</p>
+    </div>
+    <hr width="70%">
+    <p>© 2026 Event Planner. All Rights Reserved.</p>
+
+</div>
+</body>
+</html>
+

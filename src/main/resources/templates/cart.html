@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart</title>
+    <style>
+       *{
+            box-sizing:border-box;
+            margin:0;
+            padding:0;
+            font-family:Arial,sans-serif;
+        }
+
+
+        body{
+            background:linear-gradient(135deg,#f8e8ff,#e3f2fd);
+            min-height:100vh;
+            padding:40px;
+        }
+
+        .container{
+            width:60%;
+            margin:auto;
+        }
+
+        h1{
+            color:#6A0DAD;
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:15px;
+            margin-bottom:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h2{
+            color:#222;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            margin-bottom:10px;
+        }
+
+        .quantity{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.quantity form{
+    margin:0
+
+   ;
+}
+        .back-btn{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #7b2cbf;
+    color: white;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+        .card{
+    position: relative;
+}
+
+.remove-form{
+    position: absolute;
+    top: 25px;
+    right: 30px;
+}
+        .remove-btn{
+
+    background:none;
+
+    border:none;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+        .continue-btn,
+.proceed-btn{
+
+    display:inline-block;
+
+    width:200px;
+
+    padding:12px 18px;
+
+    margin:15px 8px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#7b2cbf,#b84dff);
+}
+        .continue-btn{
+
+    background:linear-gradient(90deg,#7b2cbf,#9d4edd);
+}
+
+.continue-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(123,44,191,.45);
+
+    background:linear-gradient(90deg,#6a0dad,#8f3fd8);
+}
+        .proceed-btn{
+
+    background:linear-gradient(90deg,#6a0dad,#c056ff);
+
+    margin-bottom:10px;
+}
+
+.proceed-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(123,44,191,.45);
+
+    background:linear-gradient(90deg,#5b00b5,#b34dff);
+}
+        .button-group{
+
+    display:flex;
+
+    justify-content:flex-left-end;
+
+    gap:20px;
+
+    margin-top:30px;
+}
+        .checkout-section{
+
+    width:1020px;      /* Same width as your cart cards */
+
+    margin:35px auto;
+
+}
+    </style>
+
+</head>
+
+<body>
+<div class="container">
+<a href="/menu">
+    <button class="back-btn">⬅</button>
+</a>
+<h1>Your Cart</h1>
+
+<div  class="card" th:each="cartItem ,stat: ${cartItems}" >
+    <form action="/removeItem" method="post" class="remove-form">
+
+        <input type="hidden"
+               name="index"
+               th:value="${stat.index}">
+
+        <button type="submit" class="remove-btn">
+            🗑️
+        </button>
+
+    </form>
+    <h2 th:text="${cartItem.item.name}"></h2>
+
+    <p>
+        Price:
+        ₹<span th:text="${cartItem.item.price}"></span>
+    </p>
+    <p>
+        Quantity:
+        <span th:text="${cartItem.qnty}"></span>
+    </p>
+    <p>
+    <div class="quantity">
+
+        <form action="/decrease" method="post">
+            <input type="hidden" name="index" th:value="${stat.index}">
+            <button>-</button>
+        </form>
+
+        <span th:text="${cartItem.qnty}"></span>
+
+        <form action="/increase" method="post">
+            <input type="hidden" name="index" th:value="${stat.index}">
+            <button>+</button>
+        </form>
+    </div>
+    </p>
+    <hr>
+
+</div>
+<b></b>
+    <div class="checkout-section">
+<h3 style="margin-top:40px;">
+    Total Amount: ₹
+    <span th:text="${total}"></span>
+</h3>
+    <br>
+    <div class="date-box">
+
+        <h3>
+            Event Date:
+            <span th:text="${eventDate}"></span>
+        </h3>
+
+        <h3>
+            Expected Delivery Date:
+            <span th:text="${deliveryDate}"></span>
+        </h3>
+
+    </div>
+    <div class="button-group">
+    <a href="/menu" class="continue-btn">
+        🛍️ Continue Shopping
+    </a>
+
+    <a href="/payment" class="proceed-btn">
+        Proceed
+    </a>
+        </div>
+</div>
+</div>
+</body>
+
+
+
+</html>

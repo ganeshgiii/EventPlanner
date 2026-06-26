@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org"  lang="e">
+<head>
+  <meta charset="UTF-8">
+  <title> Party Menu </title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    .container{
+    width: 700px;
+    margin: auto;
+}
+
+h1{
+    text-align:center;
+}
+    .menu-card{
+    margin-left:40px;
+    background:white;
+    padding:10px;
+    margin:8px 0;
+    border-radius:10px;
+}
+   body{
+    background:
+    linear-gradient(
+    135deg,
+    #f5efff,
+    #eef4ff);
+
+    font-family:Arial,sans-serif;
+}
+}
+    .card{
+    margin-bottom:25px;
+}
+    .container{
+    width:700px;
+    margin:auto;
+}
+
+.menu-card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+    .menu-card{
+    padding:10px;
+}
+.menu-card h3{
+    margin-bottom:8px;
+}
+
+.menu-card p{
+    margin:8px 0;
+}
+
+.menu-card button{
+    margin-top:8px;
+}
+h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+    .menu-card button{
+    background:#6a0dad;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+    h1{
+    text-align:center;
+    font-size:55px;
+    font-weight:bold;
+    color:#6a0dad;
+    letter-spacing:2px;
+    text-shadow:2px 2px 8px rgba(0,0,0,0.2);
+    margin-bottom:30px;
+}
+
+ .card{
+    background:white;
+    padding:20px;
+    margin:15px 0;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+    min-height:auto;
+}.view-cart-btn{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+
+    background:#7b2cbf;
+    color:white;
+
+    padding:15px 25px;
+
+    border:none;
+    border-radius:50px;
+
+    box-shadow:0 5px 20px rgba(123,44,191,0.4);
+
+    z-index:1000;
+}
+    .main-layout{
+    display:flex;
+    align-items:flex-start;
+    gap:30px;
+
+    justify-content:space-between;
+
+}
+
+.menu-section{
+    width:68%;
+    margin-top:55px;
+    width:68%;
+    margin-left:50px;
+}
+
+.cart-section{
+
+    width:28%;
+    background:white;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    box-shadow:0 8px 30px rgba(0,0,0,.12);
+
+    position:sticky;
+
+    top:20px;
+
+}
+.cart-section hr{
+
+    border:none;
+
+    border-top:2px dashed #d7c5ff;
+
+    margin:20px 0;
+
+}
+
+    .welcome-banner{
+
+    display:flex;
+    flex-direction:column;
+
+
+
+    background:
+    linear-gradient(
+    135deg,
+    #7b2cbf,
+    #9d4edd);
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    margin:10px 60px;
+
+    box-shadow:
+    0 10px 30px rgba(123,44,191,0.3);
+}
+}
+
+.body{
+    background:
+    linear-gradient(
+    135deg,
+    #f3e8ff,
+    #e0f2fe);
+}
+
+    .menu-card button{
+    background:linear-gradient(135deg,#7b2cbf,#9d4edd);
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.12);
+}
+    .page-title{
+
+    text-align:center;
+
+    color:#7b2cbf;
+
+    font-size:55px;
+
+    margin-bottom:50px;
+
+    text-shadow:
+    2px 2px 8px rgba(0,0,0,0.1);
+}
+
+    .welcome-banner h1{
+
+    margin-bottom:20px;
+
+    text-align:center;
+}
+
+.cart-header h2{
+
+    margin:0;
+
+    font-size:34px;
+
+}
+
+
+.cart-icon{
+
+    width:60px;
+
+    height:60px;
+
+    background:#efe3ff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+}
+.item-count{
+
+    background:#7b2cbf;
+
+    color:white;
+
+    padding:3px 12px;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+}
+
+.cart-line{
+
+    border:1px dashed #d7c5ff;
+}
+   .empty-cart{
+
+    text-align:center;
+
+    padding:30px 0;
+
+}
+
+.empty-cart h3{
+
+    color:#7b2cbf;
+
+    margin-top:15px;
+
+}
+
+.empty-cart p{
+
+    color:gray;
+}.cart-item{
+
+    background:#faf7ff;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    margin-top:15px;
+}
+.cart-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+.cart-item h3{
+
+    font-size:22px;
+
+    margin:0;
+}
+.cart-item p{
+
+    margin:6px 0;
+
+    font-size:18px;
+
+}
+    .cart-item{
+
+    background:#faf8ff;
+
+    padding:12px;
+
+    border-radius:18px;
+
+    margin-bottom:12px;
+
+    border:2px solid #efe3ff;
+
+}
+.empty-icon{
+
+    font-size:70px;
+
+    opacity:.3;
+
+}
+    .total-box{
+
+    margin-top:25px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#7b2cbf,#9d4edd);
+
+    color:white;
+
+    text-align:center;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    box-shadow:0 5px 15px rgba(123,44,191,.4);
+
+}
+ .quantity{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-top:15px;
+
+}
+
+.quantity form{
+    margin:0;
+}
+
+.quantity button{
+
+    width:30px;
+
+    height:30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#7b2cbf;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+.quantity span{
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+.qty{
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 25px;
+    text-align: center;
+}
+    .tagline{
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size:48px;
+
+    font-weight:normal;
+
+    color:#FFD56A;
+
+    margin-top:15px;
+
+    margin-bottom:20px;
+
+    text-shadow:2px 2px 8px rgba(0,0,0,0.25);
+
+    letter-spacing:1px;
+}
+
+.sub-tagline{
+
+    color:white;
+
+    font-size:22px;
+
+    letter-spacing:1px;
+
+    opacity:.95;
+}
+    .price{
+
+    color:#666;
+
+    font-size:16px;
+}
+    .quantity{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:10px;
+}
+    .back-btn{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 10px;
+
+    background:white;
+    color: #7b2cbf;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+.section-title{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin:50px 0;
+
+    white-space:nowrap;
+}
+.section-title h1{
+
+    margin:0;
+
+    font-size:60px;
+
+    font-weight:800;
+
+    color:#6a1fcf;
+
+    text-shadow:0 5px 15px rgba(106,31,207,.2);
+
+    white-space:nowrap;
+}
+.category-title{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    background:white;
+
+    padding:14px 28px;
+
+    border-radius:18px;
+
+    margin:20px 0 25px 20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    font-size:24px;
+    font-weight:700;
+
+    color:#6a1fcf;
+}
+
+
+.line{
+
+    width:120px;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:linear-gradient(to right,
+            transparent,
+            #c38cff,
+            transparent);
+}
+
+.star{
+
+    font-size:28px;
+
+    color:#b96dff;
+}
+    .proceed-link{
+    text-decoration: none;
+    display: block;
+}
+    .total-box:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(123,44,191,.35);
+}
+
+  </style>
+</head>
+<body>
+<h2><a href="/home" >
+  <button class="back-btn">⬅</button>
+</a></h2>
+<p></p>
+<div class="welcome-banner">
+  <h3>Welcome, <span th:text="${userName}"></span> 👋</h3>
+  <h3 class="tagline">
+    Let's create unforgettable memories together!
+  </h3>
+
+  <p class="sub-tagline">
+    🎉 Plan. Celebrate. Create Memories.
+  </p>
+</div>
+<div class="section-title">
+
+  <span class="line"></span>
+
+  <span class="star">✦</span>
+
+  <h1>Choose Your Party Essentials</h1>
+
+  <span class="star">✦</span>
+
+  <span class="line"></span>
+
+</div>
+
+<div class="main-layout"><!##main>
+  <div class="menu-section"><!##menu>
+    <h2 class="category-title">🍽️ Food Section</h2>
+
+<div  th:each="item,stat  : ${items}"  >
+
+  <div class="menu-card"
+       th:id="'item'+${stat.index}"
+       th:if="${item.category == 'Food'}">
+
+    <h3 th:text="${item.name}"></h3>
+
+    <p>
+      Price ₹<span th:text="${item.price}"></span>
+    </p>
+
+    <form action="/addCart" method="post">
+
+      <input type="hidden"
+             name="index"
+             th:value="${items.indexOf(item)}">
+
+      <button type="submit">
+        Add To Cart
+      </button>
+
+    </form>
+  </div>
+
+</div>
+
+
+<h2 class="category-title">Decoration Items</h2>
+
+<div   th:each="item,stat  : ${items}">
+  <div  class="menu-card" th:id="'item'+${stat.index}" th:if="${item.category == 'Decor'}">
+
+    <h3 th:text="${item.name}"></h3>
+
+    <p>
+      Price: ₹<span th:text="${item.price}"></span>
+    </p>
+    <form action="/addCart" method="post">
+
+      <input type="hidden"
+             name="index"
+             th:value="${items.indexOf(item)}">
+
+      <button type="submit">
+        Add To Cart
+      </button>
+
+    </form>
+    <hr>
+
+  </div>
+</div>
+
+
+<h2 class="category-title">Games Equipment</h2>
+
+<div th:each="item ,stat : ${items}">
+  <div class="menu-card" th:id="'item'+${stat.index}" th:if="${item.category == 'Games'}">
+
+    <h3 th:text="${item.name}"></h3>
+
+    <p>
+      Price: ₹<span th:text="${item.price}"></span>
+
+    </p>
+    <form action="/addCart" method="post">
+
+      <input type="hidden"
+             name="index"
+             th:value="${items.indexOf(item)}">
+
+      <button type="submit">
+        Add To Cart
+      </button>
+
+    </form>
+    <hr>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+</div><!##menu>
+
+
+
+
+
+  <! carrt section>
+
+
+
+
+  <div class="cart-section">
+
+    <div class="cart-header">
+
+      <div class="cart-icon">🛒</div>
+
+      <div>
+        <h2>Your Cart</h2>
+
+        <p>
+          Items :
+          <span class="item-count"
+                th:text="${cartItems.size()}">
+                </span>
+        </p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div th:if="${cartItems.isEmpty()}" class="empty-cart">
+
+      <div class="empty-icon">🛒</div>
+
+      <h3>Your cart is empty</h3>
+
+      <p>Add some items to get started!</p>
+
+    </div>
+
+
+    <div class="cart-item"
+         th:each="cartItem,stat:${cartItems}">
+
+      <div class="cart-top">
+
+        <h3 th:text="${cartItem.item.name}"></h3>
+
+        <form action="/removeItem" method="post">
+
+          <input type="hidden"
+                 name="index"
+                 th:value="${stat.index}">
+
+          <button class="remove-btn">x</button>
+
+        </form>
+
+
+</div>
+      <p>
+        ₹<span th:text="${cartItem.item.price}"></span>
+      </p>
+
+      <div class="quantity">
+
+        <form action="/decrease" method="post">
+
+          <input type="hidden"
+                 name="index"
+                 th:value="${stat.index}">
+
+          <button>-</button>
+
+        </form>
+
+        <span th:text="${cartItem.qnty}"></span>
+
+        <form action="/increase" method="post">
+
+          <input type="hidden"
+                 name="index"
+                 th:value="${stat.index}">
+
+          <button>+</button>
+
+        </form>
+
+      </div>
+
+
+    </div>
+    Total Amount :
+    ₹<span th:text="${total}"></span>
+    <a href="/payment" class="proceed-link">
+    <div class="total-box">
+      Proceed
+    </div>
+    </a>
+  </div>
+</div> <!##menu>
+<script>
+
+  window.onload = function () {
+
+      let scroll = sessionStorage.getItem("scrollPosition");
+
+      if(scroll != null){
+
+          window.scrollTo(0, parseInt(scroll));
+
+      }
+
+  }
+
+  window.onbeforeunload = function(){
+
+      sessionStorage.setItem(
+          "scrollPosition",
+          window.scrollY
+      );
+
+  }
+
+</script>
+</body>
+</html>

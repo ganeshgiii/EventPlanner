@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart</title>
+</head>
+<style>
+
+</style>
+
+<body>
+
+<h1>Your Cart</h1>
+
+<div th:each="CartItem : ${cartItems}">
+
+    <h2 th:text="${CartItem.item.name}"></h2>
+
+    <p>
+        Price:
+        ₹<span th:text="${CartItem.item.price}"></span>
+    </p>
+
+    <p>
+        Quantity:
+        <span th:text="${CartItem.qnty}"></span>
+    </p>
+
+    <hr>
+
+</div>
+
+<a href="/menu">
+    <button>Continue Shopping</button>
+</a>
+
+</body>
+
+</html>

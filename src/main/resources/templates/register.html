@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <style>body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#f8e8ff,#e3f2fd);
+    font-family:Arial,sans-serif;
+}
+
+.register-container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    text-align:center;
+    width:550px;
+}
+
+.register-container input{
+    width:90%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.register-container button[type="submit"]{
+    background:#7b2cbf;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+}
+        .back-btn{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #7b2cbf;
+    color: white;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(123,44,191,0.4);
+
+    z-index: 1000;
+}
+        .input-group{
+    width:100%;
+    margin-bottom:25px;
+    text-align:left;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-size:16px;
+    font-weight:600;
+    color:#444;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:15px;
+}
+        .register-container h2{
+    color:#7b2cbf;
+    margin-bottom:10px;
+}
+
+.register-container p{
+    color:#666;
+    margin-bottom:30px;
+}
+    </style>
+</head>
+<body>
+<a href="/home">
+    <button class="back-btn">⬅</button>
+</a>
+<div class="register-container">
+
+
+    <h2>Create Account</h2>
+    <p>Register to start planning your event</p>
+<form action="/register" method="post">
+
+    <p style="color:red;"
+       th:text="${error}">
+    </p>
+    <br>
+    <div class="input-group">
+        <label>Name</label>
+        <input type="text"
+               name="name"
+               required>
+    </div>
+    <div class="input-group">
+   <label> Enter mail:</label>
+        <input type="email" name="email" required>
+    </div>
+    <div class="input-group">
+        <label>   Enter password:</label>
+            <input type="password" name="password" required>
+           </div>
+    <b></b>
+    <button type="submit">Register</button>
+</form>
+<br><br>
+
+
+<div th:if="${showLogin}">
+
+    <p>Already have an account?</p>
+<a href="/login">
+    <button type="button">
+        Login
+    </button>
+</a>
+</div>
+</div>
+</body>
+</html>
